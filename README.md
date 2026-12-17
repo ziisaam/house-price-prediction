@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # House Price Predictor
 
 A machine learning app that estimates house prices in Ames, Iowa (USA).
@@ -21,3 +22,6 @@ streamlit run app.py
 - explore.ipynb: data exploration and model training
 - app.py: Streamlit web app
 - model.pkl: trained model
+=======
+# house-price-prediction
+>>>>>>> 7074c762e0a7ece2b14e01bf9a15edb293a84894
