@@ -1,27 +1,73 @@
-<<<<<<< HEAD
-# House Price Predictor
+# House Price Prediction
 
-A machine learning app that estimates house prices in Ames, Iowa (USA).
+A Machine Learning application that predicts house prices using a Random Forest Regressor.
 
-![App screenshot](screenshot.png)
+## Project Overview
 
-## What it does
-Enter 5 key features of a house (quality, living area, garage, year built, basement area) and the model predicts its price.
+This project uses machine learning techniques to estimate house prices based on important property features.
 
-## How it works
-- Dataset: Kaggle "House Prices - Advanced Regression Techniques"
-- Cleaning: removed columns with mostly missing values, filled the rest with the median
+The model was trained using the Ames Housing dataset.
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Matplotlib
+- Seaborn
+
+## Features
+
+- Data exploration and preprocessing
+- Random Forest Regression model
+- House price prediction through a web interface
+- Interactive user inputs
+
+## Model Performance
+
 - Model: Random Forest Regressor
-- Result: Mean Absolute Error of about $19135 on test data
+- Mean Absolute Error (MAE): 19,135
 
-## Run it locally
+## Project Structure
+
+```text
+house-price-prediction/
+│
+├── app.py
+├── explore.ipynb
+├── model.pkl
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── screenshot.png
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ziisaam/house-price-prediction.git
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
-streamlit run app.py
+```
 
-## Files
-- explore.ipynb: data exploration and model training
-- app.py: Streamlit web app
-- model.pkl: trained model
-=======
-# house-price-prediction
->>>>>>> 7074c762e0a7ece2b14e01bf9a15edb293a84894
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## Screenshot
+
+![House Price Prediction App](screenshot.png)
+
+## Author
+
+GitHub: [ziisaam](https://github.com/ziisaam)
